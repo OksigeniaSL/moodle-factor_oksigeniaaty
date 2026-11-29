@@ -291,10 +291,8 @@
 
 .fo-dia {
     margin: .9rem 0 .35rem;
-    font-size: .8rem;
+    font-size: .95rem;
     font-weight: 700;
-    letter-spacing: .06em;
-    text-transform: uppercase;
     color: var(--bs-secondary-color, #6c757d);
 }
 
@@ -311,7 +309,6 @@
     gap: .5rem;
     padding: .55rem .6rem;
     border-radius: 10px;
-    border-left: 4px solid transparent;
 }
 
 .fo-entrada + .fo-entrada {
@@ -352,7 +349,7 @@
 
 .fo-parada {
     background: var(--bs-warning-bg-subtle, #fff3cd);
-    border-left-color: var(--bs-warning, #ffc107);
+    box-shadow: inset 0 0 0 1px var(--bs-warning-border-subtle, #ffe69c);
 }
 
 .fo-parada .fo-marca {

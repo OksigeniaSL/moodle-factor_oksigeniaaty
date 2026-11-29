@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.13-dev (29 November 2026)
+
+- Plainer text in «Your accesses»: the days are sentence case, without capitals and without spacing out their letters;
+  a sign-in stopped is marked by its colour and a thin line all round instead of a stripe on one side; and a chat says
+  «Telegram (Ana)» instead of joining the two with a middle dot.
+
 ## 0.2.12-dev (27 November 2026)
 
 - The notices of a new phone, of the recovery codes and of the help of the family go by mail in the common look of the

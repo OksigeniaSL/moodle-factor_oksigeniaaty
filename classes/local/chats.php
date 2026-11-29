@@ -231,7 +231,7 @@ class chats {
             $who = $chat['ending'] !== '' ? '···' . $chat['ending'] : trim($chat['name']);
             $list[] = [
                 'id' => (int) $chat['id'],
-                'name' => $who !== '' ? $name . ' · ' . $who : $name,
+                'name' => $who !== '' ? $name . ' (' . $who . ')' : $name,
                 'since' => accesses::words((int) $chat['since'], false),
                 'channel' => clean_param($chat['channel'], PARAM_ALPHA),
             ];
