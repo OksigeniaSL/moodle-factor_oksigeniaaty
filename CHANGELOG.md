@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.14-dev (5 December 2026)
+
+- The copy of the common mail takes the relay of the organization, the way Oksigenia Marandu 0.88.0 and later send
+  every mail, as a way it went, as in Aty and Family. The notices of the factor did not depend on it: they went and go
+  as they did.
+
 ## 0.2.13-dev (29 November 2026)
 
 - Plainer text in «Your accesses»: the days are sentence case, without capitals and without spacing out their letters;
